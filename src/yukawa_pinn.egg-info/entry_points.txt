@@ -1,0 +1,2 @@
+[console_scripts]
+yukawa-pinn = yukawa_pinn.cli:main

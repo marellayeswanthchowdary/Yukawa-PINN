@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yukawa-pinn"
+version = "0.1.0"
+description = "Physics-Informed Neural Network (PINN) for Repulsive/Yukawa-Modified Gravity and Inverse Parameter Discovery"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.7.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.scripts]
+yukawa-pinn = "yukawa_pinn.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,44 @@
+{
+  "point_mass_alpha": {
+    "true_alpha": -0.4,
+    "estimated_alpha": -0.39927467703819275,
+    "alpha_abs_error": 0.0007253229618072732,
+    "alpha_rel_error_pct": 0.1813307404518183,
+    "true_lambda": 2.0,
+    "estimated_lambda": 2.0,
+    "lambda_abs_error": 0.0,
+    "lambda_rel_error_pct": 0.0,
+    "potential_rmse": 0.0006623486503458955,
+    "potential_rel_l2": 0.0014515530811548252,
+    "acceleration_rmse": 0.0005778970412985083,
+    "acceleration_rel_l2": 0.0033543162801508886,
+    "pde_residual_rmse": 0.0050406320951879025,
+    "elapsed_seconds": 44.35201550000011
+  },
+  "joint_alpha_lambda": {
+    "true_alpha": -0.4,
+    "estimated_alpha": -0.3987116813659668,
+    "alpha_abs_error": 0.0012883186340332253,
+    "alpha_rel_error_pct": 0.32207965850830633,
+    "true_lambda": 2.0,
+    "estimated_lambda": 2.009840488433838,
+    "lambda_abs_error": 0.00984048843383789,
+    "lambda_rel_error_pct": 0.49202442169189453,
+    "potential_rmse": 0.0005126425943441557,
+    "potential_rel_l2": 0.0011234686399117135,
+    "acceleration_rmse": 0.0004631361646755536,
+    "acceleration_rel_l2": 0.0026882040676436013,
+    "pde_residual_rmse": 0.0034578731283545494,
+    "elapsed_seconds": 65.83152690000043
+  },
+  "galaxy_rotation": {
+    "true_alpha": -0.35,
+    "estimated_alpha": -0.3442171514034271,
+    "alpha_rel_error_pct": 1.6522424561636728,
+    "true_lambda": 4.0,
+    "estimated_lambda": 4.0,
+    "lambda_rel_error_pct": 0.0,
+    "velocity_rmse": 0.004194258844356301,
+    "elapsed_seconds": 40.59734000000026
+  }
+}

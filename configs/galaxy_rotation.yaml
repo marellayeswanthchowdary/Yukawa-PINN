@@ -1,0 +1,48 @@
+name: galaxy_rotation
+task: galaxy_rotation
+output_dir: outputs
+
+physics:
+  gm: 1.0
+  true_alpha: -0.35
+  true_lambda: 4.0
+  disk_sigma0: 1.0
+  disk_rd: 1.5
+  disk_g: 1.0
+
+data:
+  n_obs: 40
+  r_obs_min: 0.6
+  r_obs_max: 7.5
+  noise_std: 0.015
+  n_pde: 600
+  r_pde_min: 0.1
+  r_pde_max: 8.5
+  n_bc: 128
+  r_outer: 10.0
+  seed: 42
+
+model:
+  hidden_dim: 64
+  num_hidden_layers: 3
+  activation: tanh
+  initial_alpha_guess: 0.0
+  initial_lambda_guess: 4.0
+  learn_alpha: true
+  learn_lambda: false
+
+loss_weights:
+  data: 1.0
+  pde: 2.0
+  bc_inner: 5.0
+  bc_outer: 0.5
+  alpha_reg: 0.0
+
+training:
+  epochs: 1200
+  learning_rate: 0.002
+  alpha_lr: 0.03
+  use_scheduler: true
+  scheduler_min_lr: 0.0001
+  log_interval: 200
+  device: auto

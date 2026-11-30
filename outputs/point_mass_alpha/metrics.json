@@ -1,0 +1,16 @@
+{
+  "true_alpha": -0.4,
+  "estimated_alpha": -0.39927467703819275,
+  "alpha_abs_error": 0.0007253229618072732,
+  "alpha_rel_error_pct": 0.1813307404518183,
+  "true_lambda": 2.0,
+  "estimated_lambda": 2.0,
+  "lambda_abs_error": 0.0,
+  "lambda_rel_error_pct": 0.0,
+  "potential_rmse": 0.0006623486503458955,
+  "potential_rel_l2": 0.0014515530811548252,
+  "acceleration_rmse": 0.0005778970412985083,
+  "acceleration_rel_l2": 0.0033543162801508886,
+  "pde_residual_rmse": 0.0050406320951879025,
+  "elapsed_seconds": 44.35201550000011
+}

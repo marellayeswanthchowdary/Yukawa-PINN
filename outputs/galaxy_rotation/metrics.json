@@ -1,0 +1,10 @@
+{
+  "true_alpha": -0.35,
+  "estimated_alpha": -0.3442171514034271,
+  "alpha_rel_error_pct": 1.6522424561636728,
+  "true_lambda": 4.0,
+  "estimated_lambda": 4.0,
+  "lambda_rel_error_pct": 0.0,
+  "velocity_rmse": 0.004194258844356301,
+  "elapsed_seconds": 40.59734000000026
+}

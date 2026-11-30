@@ -1,0 +1,46 @@
+name: joint_alpha_lambda
+task: point_mass
+output_dir: outputs
+
+physics:
+  gm: 1.0
+  true_alpha: -0.4
+  true_lambda: 2.0
+
+data:
+  n_obs: 1000
+  r_obs_min: 0.8
+  r_obs_max: 4.0
+  noise_std: 0.01
+  n_pde: 800
+  r_pde_min: 0.15
+  r_pde_max: 5.0
+  n_bc: 128
+  r_outer: 8.0
+  seed: 42
+
+model:
+  hidden_dim: 64
+  num_hidden_layers: 3
+  activation: tanh
+  initial_alpha_guess: 0.0
+  initial_lambda_guess: 1.2
+  learn_alpha: true
+  learn_lambda: true
+
+loss_weights:
+  data: 1.0
+  pde: 0.2
+  bc_inner: 0.0
+  bc_outer: 0.1
+  alpha_reg: 0.0
+
+training:
+  epochs: 1400
+  learning_rate: 0.001
+  alpha_lr: 0.008
+  lambda_lr: 0.015
+  use_scheduler: true
+  scheduler_min_lr: 0.0001
+  log_interval: 200
+  device: auto
